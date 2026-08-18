@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/room.jpg"  ]
+[preload  storage="./data/bgimage/dc121c0178f65430e529bf60b75ad079_t.jpg"  ]
+[preload  storage="./data/fgimage/chara/2/真Zだあ.png"  ]
+[preload  storage="./data/fgimage/chara/2/真Zだ.png"  ]
+[return]
